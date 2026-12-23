@@ -1,0 +1,43 @@
+{
+  "bundle": {
+    "version": "v1",
+    "schema": "eta-v1",
+    "lineage": {
+      "code": "dc1ea3afbac02dab3cf1d45aa55007aff81a9ad4732f5d78bcdfb94f218a32f4",
+      "config": "c617c14fbcf1d1f2ed48ef289ef46b2ddcb583b6aaaba6307673c4aa0be1fbcb",
+      "data": {
+        "train": "6dc77869504208a7837aa4f21eed459afb51faf937d86e8cbfe6e580a2c6c0da",
+        "validation": "ac09286f90378cd4076d036383ef487048c51ae643ec4109770ff1c7de2528ad",
+        "calibration": "2d38cb043f4d33dcbeb1cc0be6572660c9d68a9014df03fb5462bdb450478ab6"
+      }
+    },
+    "transform": {
+      "features": [
+        "distance_km",
+        "load",
+        "rain"
+      ],
+      "fill": 0.5010825090074436,
+      "center": [
+        497.4173653408063,
+        0.5001743086906656,
+        0.29956420512208226
+      ],
+      "scale": [
+        288.5583057974553,
+        0.2891380037350506,
+        0.45806712622895923
+      ]
+    },
+    "kind": "linear",
+    "coef": [
+      42.70058217088225,
+      11.514575469333312,
+      5.211055097611377,
+      2.782338698933662
+    ],
+    "radius": 4.941858820710081,
+    "engine": "standard"
+  },
+  "checksum": "84bd0b9b81cf84313b4475a38fa58fe576640415c49f9550c98ead9425cee5d6"
+}

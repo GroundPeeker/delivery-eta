@@ -1,0 +1,17 @@
+{
+  "seed": 2026,
+  "origin": "2026-01-01T00:00:00+00:00",
+  "orders_per_day": 1200,
+  "periods": {
+    "train": [0,21,21], "validation":[21,28,36], "calibration":[36,43,51],
+    "test":[51,58,66], "replay":[66,78,86],
+    "update_calibration":[86,93,101], "update_gate":[101,108,116]
+  },
+  "distance_km": [0,1000], "load": [0,1], "rain_probability": 0.3,
+  "late_probability": 0.025, "noise_sd": 3, "maturity_hours": 169,
+  "slices": {"far_km":800,"busy_load":0.8},
+  "quality": {"max_mae":2.8,"max_slice_mae":3.1,"min_coverage":0.87,"max_width":13,"min_complex_gain":0.05,"max_regression":0.02},
+  "bootstrap": 1999,
+  "load_test":{"rps":20,"warmup":15,"repeats":3,"calls":60,"p95_ms":100,"timeout_ms":20},
+  "release":{"share":0.2,"min_requests":180,"max_errors":0.01,"max_missing":0.05,"bad_windows":2,"psi":0.2,"slow_ms":150}
+}

@@ -1,0 +1,10 @@
+{
+  "train_n": 29951,
+  "excluded": 1200,
+  "mae_delta": -0.00031044570959082307,
+  "quality_pass": true,
+  "service_pass": true,
+  "status": "eligible_for_shadow",
+  "active": "84bd0b9b81cf84313b4475a38fa58fe576640415c49f9550c98ead9425cee5d6",
+  "proposed": "8a76ddf8229fa2739d5fdf830cbb28c587b8d6b17b5fe7ffdc4f1b9c57ca90b2"
+}
